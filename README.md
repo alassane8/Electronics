@@ -29,7 +29,7 @@ cd <nom-du-projet>
 # Compiler
 pio run
 
-# Téléverser sur la carte
+# Téléverser sur la carte       
 pio run --target upload
 
 # Ouvrir le moniteur série
