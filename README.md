@@ -6,6 +6,7 @@ Chaque dossier correspond à un mini-projet ou à un exercice pour progresser pa
 ## Objectif
 
 Apprendre et pratiquer :
+
 - la programmation de microcontrôleurs (Arduino Uno, Nano, ESP32…) ;
 - la lecture de capteurs et le pilotage d'actionneurs ;
 - l'organisation propre d'un projet embarqué sous PlatformIO.
